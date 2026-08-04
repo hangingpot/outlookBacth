@@ -49,7 +49,11 @@ python password_to_token.py
 
 ### 运行
 ```bash
+# 项目注册流程
 python project_register.py
+
+# 只拉取某邮箱验证码（不跑注册）
+python project_register.py --otp you@outlook.com
 ```
 
 ### 结果文件
