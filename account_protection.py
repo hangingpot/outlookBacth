@@ -3,9 +3,6 @@ import json
 import random
 from datetime import datetime, timezone
 
-from mailbox_pool import find_account_by_email
-from email_otp import poll_otp
-
 
 def load_account_protection_cfg():
     with open('config.json', 'r', encoding='utf-8') as f:
@@ -34,6 +31,10 @@ def handle_account_protection(page, controller=None, wait_ms=8000):
 
     controller: 若传入 BaseBrowserController，优先用 smooth_type / smooth_click。
     """
+    # 惰性导入，避免 get_token ↔ account_protection ↔ email_otp 循环依赖
+    from mailbox_pool import find_account_by_email
+    from email_otp import poll_otp
+
     cfg = load_account_protection_cfg()
     if not cfg.get('enabled'):
         return True
