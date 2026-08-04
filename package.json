@@ -1,0 +1,23 @@
+{
+  "name": "outlookregister",
+  "version": "1.0.0",
+  "description": "Outlook 注册机   选择器经常更新，不保证时效性，自行测试。",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/LainsNL/OutlookRegister.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/LainsNL/OutlookRegister/issues"
+  },
+  "homepage": "https://github.com/LainsNL/OutlookRegister#readme",
+  "devDependencies": {
+    "@studyzy/openspec-cn": "~1.6.0"
+  }
+}

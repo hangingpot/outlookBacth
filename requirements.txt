@@ -1,0 +1,4 @@
+faker
+requests
+playwright
+patchright>=1.60.0
